@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consistency Consult | Elite Travel, Tour & Educational Consultancy</title>
+  <meta name="description" content="Consistency Consult provides bespoke corporate & leisure travel packages, elite study abroad university placements, and certified visa and immigration solutions.">
+  
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#0B2265',
+              light: '#16368C',
+              dark: '#061238',
+            },
+            gold: {
+              DEFAULT: '#D4AF37',
+              light: '#F3E5AB',
+              dark: '#AA820A',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/custom.css">
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen">
+
+  <!-- ==================== HEADER ==================== -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-5">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center space-x-3 group">
+        <div class="h-10 w-10 bg-gradient-gold rounded-xl flex items-center justify-center font-bold text-navy shadow-lg transition-transform group-hover:rotate-6">
+          <span class="font-serif text-lg tracking-tighter">C</span>
+        </div>
+        <div>
+          <span class="text-white text-lg font-bold tracking-widest block uppercase font-serif">Consistency</span>
+          <span class="text-gold text-[10px] tracking-[0.25em] block uppercase font-medium -mt-1">Consult</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center space-x-8">
+        <a href="index.html" class="nav-link text-white text-sm font-medium hover:text-gold transition-colors tracking-wide">Home</a>
+        
+        <!-- Pillar Dropdown 1 -->
+        <div class="relative group">
+          <button class="nav-link text-white text-sm font-medium hover:text-gold transition-colors tracking-wide flex items-center py-2">
+            Leisure & Tours
+            <svg class="h-4 w-4 ml-1 transform group-hover:rotate-180 transition-transform text-gold/80" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="absolute top-full left-0 mt-1 w-64 bg-navy-dark/95 border border-gold/15 rounded-xl shadow-2xl overflow-hidden invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-200 transform translate-y-2 group-hover:translate-y-0 backdrop-blur-md">
+            <div class="p-3 space-y-1">
+              <a href="tours.html" class="block p-3 rounded-lg hover:bg-white/5 transition-colors">
+                <span class="text-white text-sm font-semibold block">Bespoke Itineraries</span>
+                <span class="text-gray-400 text-xs block mt-0.5">Custom curated luxury vacation journeys.</span>
+              </a>
+              <a href="tours.html" class="block p-3 rounded-lg hover:bg-white/5 transition-colors">
+                <span class="text-white text-sm font-semibold block">Corporate Relocations</span>
+                <span class="text-gray-400 text-xs block mt-0.5">Corporate business logistics & retreats.</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar Dropdown 2 -->
+        <div class="relative group">
+          <button class="nav-link text-white text-sm font-medium hover:text-gold transition-colors tracking-wide flex items-center py-2">
+            Study Abroad
+            <svg class="h-4 w-4 ml-1 transform group-hover:rotate-180 transition-transform text-gold/80" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="absolute top-full left-1/2 -translate-x-1/2 mt-1 w-72 bg-navy-dark/95 border border-gold/15 rounded-xl shadow-2xl overflow-hidden invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-200 transform translate-y-2 group-hover:translate-y-0 backdrop-blur-md">
+            <div class="p-3 space-y-1">
+              <a href="study-abroad.html" class="block p-3 rounded-lg hover:bg-white/5 transition-colors">
+                <span class="text-white text-sm font-semibold block">Partner University Grid</span>
+                <span class="text-gray-400 text-xs block mt-0.5">Explore degrees in USA, UK, Canada & Germany.</span>
+              </a>
+              <a href="study-abroad.html#timeline" class="block p-3 rounded-lg hover:bg-white/5 transition-colors">
+                <span class="text-white text-sm font-semibold block">Elite Placement Services</span>
+                <span class="text-gray-400 text-xs block mt-0.5">Assessment & Document preparation steps.</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pillar Dropdown 3 -->
+        <div class="relative group">
+          <button class="nav-link text-white text-sm font-medium hover:text-gold transition-colors tracking-wide flex items-center py-2">
+            Visa Services
+            <svg class="h-4 w-4 ml-1 transform group-hover:rotate-180 transition-transform text-gold/80" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="absolute top-full right-0 mt-1 w-64 bg-navy-dark/95 border border-gold/15 rounded-xl shadow-2xl overflow-hidden invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-200 transform translate-y-2 group-hover:translate-y-0 backdrop-blur-md">
+            <div class="p-3 space-y-1">
+              <a href="visa.html" class="block p-3 rounded-lg hover:bg-white/5 transition-colors">
+                <span class="text-white text-sm font-semibold block">Document Checklist Generator</span>
+                <span class="text-gray-400 text-xs block mt-0.5">Canadian Study, US F1 & UK skilled visas.</span>
+              </a>
+              <a href="visa.html#compliance" class="block p-3 rounded-lg hover:bg-white/5 transition-colors">
+                <span class="text-white text-sm font-semibold block">Compliance Advisory</span>
+                <span class="text-gray-400 text-xs block mt-0.5">High success rates & IRCC legal updates.</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Client Portal CTA Button -->
+      <div class="hidden lg:flex items-center space-x-4">
+        <a href="portal.html" class="border border-gold text-gold hover:bg-gold hover:text-navy font-semibold text-xs px-5 py-2.5 rounded-full transition-all uppercase tracking-widest shadow-lg shadow-gold/10">
+          Client Portal
+        </a>
+        <a href="contact.html" class="bg-gradient-gold text-navy hover:scale-105 font-bold text-xs px-5 py-2.5 rounded-full transition-all uppercase tracking-widest shadow-xl shadow-gold/25">
+          Elite Booking
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button Toggle -->
+      <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-xl text-white hover:text-gold transition-colors focus:outline-none">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Mobile Menu Navigation Drawer Overlay -->
+  <div id="mobile-menu-drawer" class="fixed inset-0 z-50 bg-navy-dark/95 backdrop-blur-lg transform translate-x-full transition-transform duration-300 lg:hidden flex justify-end">
+    <div class="w-full max-w-sm h-full bg-navy border-l border-gold/15 p-6 flex flex-col justify-between shadow-2xl relative overflow-y-auto">
+      
+      <!-- Close Button -->
+      <button id="mobile-menu-close" class="absolute top-6 right-6 p-2 text-white hover:text-gold transition-colors">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="space-y-8 mt-12">
+        <a href="index.html" class="flex items-center space-x-3">
+          <div class="h-10 w-10 bg-gradient-gold rounded-xl flex items-center justify-center font-bold text-navy shadow-lg">
+            <span class="font-serif text-lg tracking-tighter">C</span>
+          </div>
+          <div>
+            <span class="text-white text-lg font-bold tracking-widest block uppercase font-serif">Consistency</span>
+            <span class="text-gold text-[10px] tracking-[0.25em] block uppercase font-medium -mt-1">Consult</span>
+          </div>
+        </a>
+
+        <!-- Drawer Links accordion -->
+        <nav class="space-y-4">
+          <a href="index.html" class="block text-white text-lg font-bold hover:text-gold transition-colors border-b border-white/5 pb-2">Home</a>
+          
+          <div class="space-y-2">
+            <button class="mobile-dropdown-toggle w-full flex justify-between items-center text-white text-lg font-bold hover:text-gold transition-colors border-b border-white/5 pb-2">
+              Leisure & Tours
+              <svg class="dropdown-arrow h-5 w-5 text-gold transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="hidden bg-white/5 rounded-xl p-3 space-y-2.5">
+              <a href="tours.html" class="block text-gray-300 text-sm hover:text-gold">Bespoke Itineraries</a>
+              <a href="tours.html" class="block text-gray-300 text-sm hover:text-gold">Corporate Retreats</a>
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <button class="mobile-dropdown-toggle w-full flex justify-between items-center text-white text-lg font-bold hover:text-gold transition-colors border-b border-white/5 pb-2">
+              Study Abroad
+              <svg class="dropdown-arrow h-5 w-5 text-gold transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="hidden bg-white/5 rounded-xl p-3 space-y-2.5">
+              <a href="study-abroad.html" class="block text-gray-300 text-sm hover:text-gold">Partner Universities</a>
+              <a href="study-abroad.html#timeline" class="block text-gray-300 text-sm hover:text-gold">Admission Assessment</a>
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <button class="mobile-dropdown-toggle w-full flex justify-between items-center text-white text-lg font-bold hover:text-gold transition-colors border-b border-white/5 pb-2">
+              Visa Services
+              <svg class="dropdown-arrow h-5 w-5 text-gold transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="hidden bg-white/5 rounded-xl p-3 space-y-2.5">
+              <a href="visa.html" class="block text-gray-300 text-sm hover:text-gold">Document Checklist Generator</a>
+              <a href="visa.html#compliance" class="block text-gray-300 text-sm hover:text-gold">Legal Standing Compliance</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+
+      <div class="space-y-4 mt-8">
+        <a href="portal.html" class="block text-center border border-gold text-gold font-semibold px-6 py-3 rounded-full uppercase text-xs tracking-widest">
+          Client Portal
+        </a>
+        <a href="contact.html" class="block text-center bg-gradient-gold text-navy font-bold px-6 py-3 rounded-full uppercase text-xs tracking-widest shadow-lg">
+          Book Consultation
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- ==================== HERO SECTION & SMART SEARCH WIDGET ==================== -->
+  <main class="flex-grow">
+    
+    <!-- Hero Wrapper with premium background dusk gradient and global skyline image -->
+    <section class="relative min-h-[90vh] bg-[#061238] flex items-center pt-24 pb-16 overflow-hidden">
+      <!-- Immersive Image Layer with Gold/Navy Vignette overlays -->
+      <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1920&q=80" alt="World Skylines" class="w-full h-full object-cover opacity-25">
+        <div class="absolute inset-0 bg-gradient-to-r from-navy-dark via-navy-dark/95 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-navy-dark via-transparent to-navy-dark/40"></div>
+        <!-- Sparkling ambient graphics -->
+        <div class="absolute top-1/4 left-1/3 w-96 h-96 bg-gold/10 rounded-full blur-[100px] animate-pulse"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] bg-navy/20 rounded-full blur-[120px]"></div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-6 w-full relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Left Side Column: High Impact Brand Headline -->
+        <div class="lg:col-span-6 space-y-6 animate-fade-in-up text-center lg:text-left">
+          <span class="inline-flex items-center space-x-2 bg-gold/10 border border-gold/25 px-4 py-1.5 rounded-full text-gold font-bold text-xs uppercase tracking-widest shadow">
+            <span>✨</span> <span>Global Mobility Experts</span>
+          </span>
+          <h1 class="text-4xl sm:text-5xl xl:text-6xl font-serif text-white font-bold leading-tight">
+            Elevate Your Global <br class="hidden sm:inline">
+            <span class="text-gradient-gold font-bold">Horizon & Career</span>
+          </h1>
+          <p class="text-gray-300 text-base sm:text-lg max-w-xl font-light leading-relaxed">
+            We curate bespoke luxury travel package itineraries, secure premium global university placements, and provide elite end-to-end legal visa compliance services with a historic <span class="text-gold font-semibold">98.4% success standard</span>.
+          </p>
+          <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 pt-2">
+            <a href="contact.html" class="bg-gradient-gold text-navy font-bold text-sm px-8 py-3.5 rounded-full shadow-2xl hover:scale-105 transition-transform uppercase tracking-widest flex items-center justify-center">
+              Explore Placements
+              <svg class="h-4 w-4 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+            <a href="portal.html" class="border border-white/20 text-white hover:bg-white/10 font-bold text-sm px-8 py-3.5 rounded-full transition-colors uppercase tracking-widest flex items-center justify-center">
+              Portal Access
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Side Column: Smart Search Widget container -->
+        <div class="lg:col-span-6 animate-fade-in-up animation-delay-200">
+          <div class="bg-navy-dark/80 rounded-3xl border border-gold/15 shadow-2xl p-6 md:p-8 backdrop-blur-lg">
+            
+            <h2 class="text-white text-xl font-serif mb-6 text-center lg:text-left">Configure Your Global Plan</h2>
+            
+            <!-- Smart Search Widget Tab Links -->
+            <div class="grid grid-cols-3 gap-2 border-b border-white/10 pb-4 mb-6">
+              <button data-tab="tour" class="search-tab-btn border-b-2 border-[#D4AF37] text-[#D4AF37] bg-white/10 py-3 text-xs md:text-sm font-semibold transition-all rounded-t-xl hover:bg-white/5 uppercase tracking-wider flex flex-col md:flex-row items-center justify-center gap-1">
+                <span>✈️</span> <span>Book Tour</span>
+              </button>
+              <button data-tab="degree" class="search-tab-btn border-b-2 border-transparent text-gray-400 py-3 text-xs md:text-sm font-semibold transition-all rounded-t-xl hover:bg-white/5 uppercase tracking-wider flex flex-col md:flex-row items-center justify-center gap-1">
+                <span>🎓</span> <span>Explore Degrees</span>
+              </button>
+              <button data-tab="visa" class="search-tab-btn border-b-2 border-transparent text-gray-400 py-3 text-xs md:text-sm font-semibold transition-all rounded-t-xl hover:bg-white/5 uppercase tracking-wider flex flex-col md:flex-row items-center justify-center gap-1">
+                <span>🛂</span> <span>Visa Check</span>
+              </button>
+            </div>
+
+            <!-- Tab Content Panel 1: Book Tour -->
+            <div id="panel-tour" class="search-panel">
+              <form id="form-book-tour" class="space-y-4">
+                <div>
+                  <label class="block text-xs uppercase tracking-wider text-gray-400 font-bold mb-1.5">Destination Category</label>
+                  <select name="destination" class="w-full bg-white/5 border border-white/10 text-white rounded-xl p-3 focus:border-gold focus:outline-none text-sm" required>
+                    <option value="" class="bg-navy-dark">Select Dream Destination...</option>
+                    <option value="safari" class="bg-navy-dark">Kenya & Tanzania Safari</option>
+                    <option value="europe" class="bg-navy-dark">Elite Europe Grand Cultural</option>
+                    <option value="tokyo" class="bg-navy-dark">Tokyo, Kyoto & Mt. Fuji</option>
+                  </select>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs uppercase tracking-wider text-gray-400 font-bold mb-1.5">Departure Date</label>
+                    <input type="date" name="travel-date" class="w-full bg-white/5 border border-white/10 text-white rounded-xl p-3 focus:border-gold focus:outline-none text-sm" required>
+                  </div>
+                  <div>
+                    <label class="block text-xs uppercase tracking-wider text-gray-400 font-bold mb-1.5">Group Size</label>
+                    <select name="group-size" class="w-full bg-white/5 border border-white/10 text-white rounded-xl p-3 focus:border-gold focus:outline-none text-sm" required>
+                      <option value="1" class="bg-navy-dark">Individual / Elite Solo</option>
+                      <option value="2" class="bg-navy-dark">Elite Couple</option>
+                      <option value="4" class="bg-navy-dark">Luxury Group (4 - 8)</option>
+                      <option value="corporate" class="bg-navy-dark">Corporate Team</option>
+                    </select>
+                  </div>
+                </div>
+                <button type="submit" class="w-full bg-gradient-gold text-navy font-bold py-3.5 rounded-xl uppercase text-xs tracking-widest shadow-xl shadow-gold/20 hover:opacity-95 hover:scale-[1.01] transition-all mt-4">
+                  Search Premium Itineraries
+                </button>
+              </form>
+            </div>
+
+            <!-- Tab Content Panel 2: Explore Degrees -->
+            <div id="panel-degree" class="search-panel hidden">
+              <form id="form-explore-degrees" class="space-y-4">
+                <div>
+                  <label class="block text-xs uppercase tracking-wider text-gray-400 font-bold mb-1.5">Destination Country</label>
+                  <select name="country" class="w-full bg-white/5 border border-white/10 text-white rounded-xl p-3 focus:border-gold focus:outline-none text-sm" required>
+                    <option value="" class="bg-navy-dark">Select Country Placement...</option>
+                    <option value="USA" class="bg-navy-dark">United States</option>
+                    <option value="UK" class="bg-navy-dark">United Kingdom</option>
+                    <option value="Canada" class="bg-navy-dark">Canada</option>
+                    <option value="Germany" class="bg-navy-dark">Germany</option>
+                    <option value="Australia" class="bg-navy-dark">Australia</option>
+                  </select>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs uppercase tracking-wider text-gray-400 font-bold mb-1.5">Field of Study</label>
+                    <select name="field" class="w-full bg-white/5 border border-white/10 text-white rounded-xl p-3 focus:border-gold focus:outline-none text-sm" required>
+                      <option value="" class="bg-navy-dark">Field...</option>
+                      <option value="Computer" class="bg-navy-dark">STEM & Informatics</option>
+                      <option value="Business" class="bg-navy-dark">MBA & Finance</option>
+                      <option value="Medicine" class="bg-navy-dark">Health Sciences</option>
+                      <option value="Engineering" class="bg-navy-dark">Engineering</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-xs uppercase tracking-wider text-gray-400 font-bold mb-1.5">Degree Level</label>
+                    <select name="level" class="w-full bg-white/5 border border-white/10 text-white rounded-xl p-3 focus:border-gold focus:outline-none text-sm" required>
+                      <option value="undergrad" class="bg-navy-dark">Bachelors Degree</option>
+                      <option value="postgrad" class="bg-navy-dark">Masters Degree</option>
+                      <option value="phd" class="bg-navy-dark">Doctorate (PhD)</option>
+                    </select>
+                  </div>
+                </div>
+                <button type="submit" class="w-full bg-gradient-gold text-navy font-bold py-3.5 rounded-xl uppercase text-xs tracking-widest shadow-xl shadow-gold/20 hover:opacity-95 hover:scale-[1.01] transition-all mt-4">
+                  Match Universities
+                </button>
+              </form>
+            </div>
+
+            <!-- Tab Content Panel 3: Check Visa -->
+            <div id="panel-visa" class="search-panel hidden">
+              <form id="form-visa-eligibility" class="space-y-4">
+                <div>
+                  <label class="block text-xs uppercase tracking-wider text-gray-400 font-bold mb-1.5">Your Current Nationality</label>
+                  <input type="text" name="nationality" placeholder="e.g. Ghanaian, Nigerian, Kenyan" class="w-full bg-white/5 border border-white/10 text-white rounded-xl p-3 focus:border-gold focus:outline-none placeholder-gray-500 text-sm" required>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs uppercase tracking-wider text-gray-400 font-bold mb-1.5">Target Destination</label>
+                    <select name="target-country" class="w-full bg-white/5 border border-white/10 text-white rounded-xl p-3 focus:border-gold focus:outline-none text-sm" required>
+                      <option value="" class="bg-navy-dark">Destination...</option>
+                      <option value="Canada" class="bg-navy-dark">Canada</option>
+                      <option value="USA" class="bg-navy-dark">United States</option>
+                      <option value="UK" class="bg-navy-dark">United Kingdom</option>
+                      <option value="Germany" class="bg-navy-dark">Schengen (Europe)</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label class="block text-xs uppercase tracking-wider text-gray-400 font-bold mb-1.5">Purpose of Travel</label>
+                    <select name="purpose" class="w-full bg-white/5 border border-white/10 text-white rounded-xl p-3 focus:border-gold focus:outline-none text-sm" required>
+                      <option value="" class="bg-navy-dark">Purpose...</option>
+                      <option value="Study" class="bg-navy-dark">Academic Studies</option>
+                      <option value="Work" class="bg-navy-dark">Skilled Relocation</option>
+                      <option value="Tourism" class="bg-navy-dark">Leisure Travel</option>
+                    </select>
+                  </div>
+                </div>
+                <button type="submit" class="w-full bg-gradient-gold text-navy font-bold py-3.5 rounded-xl uppercase text-xs tracking-widest shadow-xl shadow-gold/20 hover:opacity-95 hover:scale-[1.01] transition-all mt-4">
+                  Assess Eligibility Outcome
+                </button>
+              </form>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== SEARCH RESULTS DISPLAY CONTAINER ==================== -->
+    <section id="search-results-wrapper" class="hidden py-16 bg-[#061238] border-t border-gold/15">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-white text-2xl font-serif mb-8 text-center">Interactive Matches Matched</h2>
+        <div id="search-results-display" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Dynamic JS Search Results Card inserts here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BUSINESS PILLARS & FEATURES ==================== -->
+    <section class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+          <span class="text-gold font-bold text-xs uppercase tracking-widest">Premium Offerings</span>
+          <h2 class="text-3xl sm:text-4xl font-serif font-bold text-navy">Three Elite Pillars of Consistency</h2>
+          <p class="text-gray-500 font-light leading-relaxed text-sm sm:text-base">
+            We provide unmatched professional excellence across global travel planning, premium international education counseling, and complex immigration advisory.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          
+          <!-- Card Pillar 1: Leisure -->
+          <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 hover-gold-grow transition-all shadow-sm">
+            <div class="h-12 w-12 bg-gold/10 rounded-2xl flex items-center justify-center text-navy mb-6 text-xl">✈️</div>
+            <h3 class="text-xl font-bold text-navy mb-3">Leisure & Tour Packages</h3>
+            <p class="text-gray-500 text-sm leading-relaxed mb-6 font-light">
+              Premium custom-tailored itineraries, luxury vacations, and corporate incentive tours to elite global destinations. Designed with absolute prestige and smooth VIP transfers.
+            </p>
+            <a href="tours.html" class="text-gold font-bold text-xs uppercase tracking-widest hover:text-gold-dark transition-colors flex items-center">
+              View Itineraries
+              <svg class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Card Pillar 2: Study Abroad -->
+          <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 hover-gold-grow transition-all shadow-sm">
+            <div class="h-12 w-12 bg-gold/10 rounded-2xl flex items-center justify-center text-navy mb-6 text-xl">🎓</div>
+            <h3 class="text-xl font-bold text-navy mb-3">Study Abroad Placements</h3>
+            <p class="text-gray-500 text-sm leading-relaxed mb-6 font-light">
+              Dedicated placement support to elite world-ranked universities in the USA, UK, Canada, and Germany. Direct placement application and scholarship opportunities processing.
+            </p>
+            <a href="study-abroad.html" class="text-gold font-bold text-xs uppercase tracking-widest hover:text-gold-dark transition-colors flex items-center">
+              Explore Placements
+              <svg class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Card Pillar 3: Visa Assistance -->
+          <div class="bg-slate-50 border border-slate-100 rounded-3xl p-8 hover-gold-grow transition-all shadow-sm">
+            <div class="h-12 w-12 bg-gold/10 rounded-2xl flex items-center justify-center text-navy mb-6 text-xl">🛂</div>
+            <h3 class="text-xl font-bold text-navy mb-3">Immigration & Visa Advisory</h3>
+            <p class="text-gray-500 text-sm leading-relaxed mb-6 font-light">
+              End-to-end legal support, certified IRCC documentation reviews, and consular F-1 interview prep modules. We boast a historic 98.4% success-rate standard.
+            </p>
+            <a href="visa.html" class="text-gold font-bold text-xs uppercase tracking-widest hover:text-gold-dark transition-colors flex items-center">
+              Check Requirements
+              <svg class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== HIGH-TRUST STATISTICS BAR ==================== -->
+    <section class="py-16 bg-navy text-white relative overflow-hidden">
+      <!-- Graphic overlays -->
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(212,175,55,0.1)_0%,transparent_70%)]"></div>
+      <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+          
+          <div class="space-y-1">
+            <p class="text-3xl sm:text-4xl font-serif font-bold text-gold">98.4%</p>
+            <p class="text-gray-400 text-xs sm:text-sm uppercase tracking-wider">Visa Success Rate</p>
+          </div>
+
+          <div class="space-y-1">
+            <p class="text-3xl sm:text-4xl font-serif font-bold text-gold">1,200+</p>
+            <p class="text-gray-400 text-xs sm:text-sm uppercase tracking-wider">Universities Partnered</p>
+          </div>
+
+          <div class="space-y-1">
+            <p class="text-3xl sm:text-4xl font-serif font-bold text-gold">5,000+</p>
+            <p class="text-gray-400 text-xs sm:text-sm uppercase tracking-wider">Clients Relocated</p>
+          </div>
+
+          <div class="space-y-1">
+            <p class="text-3xl sm:text-4xl font-serif font-bold text-gold">24/7</p>
+            <p class="text-gray-400 text-xs sm:text-sm uppercase tracking-wider">Elite Legal Support</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-navy text-white border-t border-gold/15 pt-20 pb-8">
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+      
+      <!-- Column 1: Info and Brand -->
+      <div class="space-y-6">
+        <a href="index.html" class="flex items-center space-x-3">
+          <div class="h-10 w-10 bg-gradient-gold rounded-xl flex items-center justify-center font-bold text-navy shadow-lg">
+            <span class="font-serif text-lg tracking-tighter">C</span>
+          </div>
+          <div>
+            <span class="text-white text-lg font-bold tracking-widest block uppercase font-serif">Consistency</span>
+            <span class="text-gold text-[10px] tracking-[0.25em] block uppercase font-medium -mt-1">Consult</span>
+          </div>
+        </a>
+        <p class="text-gray-400 text-sm font-light leading-relaxed">
+          consistency consult handles elite university admissions, secure tourist/student visas, and luxury custom itineraries worldwide with high legal credentials.
+        </p>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div>
+        <h4 class="text-gold font-bold text-xs uppercase tracking-widest mb-6">Expertise</h4>
+        <ul class="space-y-3.5 text-sm text-gray-400 font-light">
+          <li><a href="tours.html" class="hover:text-gold transition-colors">Luxury Vacations</a></li>
+          <li><a href="study-abroad.html" class="hover:text-gold transition-colors">Study Placements</a></li>
+          <li><a href="visa.html" class="hover:text-gold transition-colors">Visa Checklist Engine</a></li>
+          <li><a href="portal.html" class="hover:text-gold transition-colors">Secure Client Portal</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Contact details -->
+      <div>
+        <h4 class="text-gold font-bold text-xs uppercase tracking-widest mb-6">Elite Headquarters</h4>
+        <ul class="space-y-3.5 text-sm text-gray-400 font-light">
+          <li class="flex items-start">
+            <span class="mr-2">📍</span>
+            <span>Suite 404, Prestige Corporate Towers, Airport City, Accra, Ghana</span>
+          </li>
+          <li class="flex items-center">
+            <span class="mr-2">✉️</span>
+            <a href="mailto:elite@consistencyconsult.com" class="hover:text-gold transition-colors">elite@consistencyconsult.com</a>
+          </li>
+          <li class="flex items-center">
+            <span class="mr-2">📞</span>
+            <a href="tel:+233540000000" class="hover:text-gold transition-colors">+233 (0) 54 000 0000</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Newsletter widget -->
+      <div class="space-y-4">
+        <h4 class="text-gold font-bold text-xs uppercase tracking-widest mb-6">Private Briefing</h4>
+        <p class="text-gray-400 text-sm font-light leading-relaxed">
+          Subscribe to receive elite travel bulletins, scholarship application windows, and visa policy updates.
+        </p>
+        <form id="newsletter-form" class="flex flex-col space-y-2">
+          <input type="email" placeholder="Your executive email..." class="bg-white/5 border border-white/10 rounded-xl p-3 text-white text-sm focus:border-gold focus:outline-none transition placeholder-gray-600" required>
+          <button type="submit" class="bg-gradient-gold text-navy font-bold py-3 rounded-xl uppercase text-[10px] tracking-widest shadow hover:opacity-95 transition-all">
+            Secure Subscription
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Sub Footer -->
+    <div class="max-w-7xl mx-auto px-6 border-t border-white/5 pt-8 text-center md:text-left md:flex md:justify-between md:items-center text-xs text-gray-500 font-light">
+      <p>&copy; 2026 Consistency Consult Limited. All legal rights reserved.</p>
+      <div class="flex space-x-6 justify-center mt-4 md:mt-0">
+        <a href="#" class="hover:text-gold">Legal Advisory Statement</a>
+        <a href="#" class="hover:text-gold">Privacy Mandate</a>
+        <a href="#" class="hover:text-gold">IRCC Compliance</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script type="module" src="assets/js/main.js"></script>
+  <script type="module" src="assets/js/search.js"></script>
+</body>
+</html>
